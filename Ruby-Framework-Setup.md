@@ -5,4 +5,4 @@
 - Run 'rails new .' to setup the new project
 > optional: overcommit --install on the git repo
 - Switch from sqplite to postgresql: https://www.daveferrara1.com/ruby-in-rails-switch-from-sqlite3-to-postgres/
-#note: if you are copy database.yml, remember to change the database name otherwise the database will be corrupted (common sense)-
+> note: if you are copy database.yml, remember to change the database name otherwise the database will be corrupted (common sense)
