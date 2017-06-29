@@ -13,3 +13,18 @@ Table of contents:
     * Estimation & Priority
     * Sprint Planning
     * Daily Activity
+
+
+# Introduction to Jira
+
+Jira is one of top-of-the-line project management tools used by Agile team.
+
+Advantage:
+* Provide developers visual tracking on the progress, statuses, stages, obstacles of tickets they are working on
+* Provide PM with tracking the progress of the whole project team, burn-down chart, velocity to calculate the performance of team member
+* Built-in tools adapted to Agile methodology
+
+Disadvantage:
+* High cost
+* Configuration is difficult
+* Redundant features
