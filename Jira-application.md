@@ -31,4 +31,12 @@ Disadvantage:
 
 # Setup Jira Project
 
-![](http://prntscr.com/fph636)
+Actor: Jira Admin
+Go to Project/Create a Project
+![](https://image.prntscr.com/image/95sVDd_YTCmbHTxdJ8mdRg.png)
+
+Choose the project template: Scrum software development
+![](https://image.prntscr.com/image/5a2sNIXmRnWnoqU2wNdhfw.png)
+
+Input a project name and key (key will be used as prefix for all ticket title)
+![](https://image.prntscr.com/image/w4PlH76wTlup3FxzctFo2w.png)
