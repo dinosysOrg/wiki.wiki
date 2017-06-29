@@ -28,3 +28,7 @@ Disadvantage:
 * High cost
 * Configuration is difficult
 * Redundant features
+
+# Setup Jira Project
+
+![](http://prntscr.com/fph636)
