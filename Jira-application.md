@@ -130,3 +130,7 @@ You will need to login in Trello at the same time to authorize for the importing
 
 After authorized, you can choose the board you want to import, it will create a NEW project space in Jira.
 ![](https://image.prntscr.com/image/6cRp7TIBStmzynqgLpVSzw.png)
+
+# 6. Using Jira
+## Ticket Creation
+### Module creation
