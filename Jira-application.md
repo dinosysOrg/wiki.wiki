@@ -3,14 +3,15 @@ This repository purpose is to document the process of Agile Project Management u
 Table of contents:
 1. Introduction to Jira
 2. Setup Jira project
-3. Configure Jira project
+3. Align Jira ticket type with Agile methodology
+4. Configure Jira project
     * Board Configuration
     * Ticket type Configuration
     * Components Configuration
     * Workflow Configuration
     * Screen Configuration
-4. Import Trello board to Jira
-5. Using Jira
+5. Import Trello board to Jira
+6. Using Jira
     * Ticket Creation
     * Estimation & Priority
     * Sprint Planning
@@ -44,7 +45,34 @@ Choose the project template: Scrum software development
 Input a project name and key (key will be used as prefix for all ticket title)
 ![](https://image.prntscr.com/image/w4PlH76wTlup3FxzctFo2w.png)
 
-# 3. Configure Jira Project
+# 3. Align Jira ticket type with Agile methodology
+
+In Agile, we divide the work into:
+
+* Module
+
+* Backlog
+
+* Task
+
+In Jira, we have correspondent ticket types:
+
+* Epic ![](https://image.prntscr.com/image/b24phtnaTBevfoumoQG7RQ.png)
+
+   Each epic is written as a big module and can contain multiple stories.
+   Ex: Path Management, etc.
+
+* Story ![](https://image.prntscr.com/image/4NMhJXjsTDWdi4qo-erqHw.png)
+
+   Each story is written as a functional user story, it should be as precise and specific as possible.
+   Ex: As a visitor, I can see introduction videos of paths.
+
+* Sub-task ![](https://image.prntscr.com/image/zhg4v8ktSF_jmayfqH4gxQ.png)
+
+   Each sub-task can be written in technical terms. These sub-tasks are divided after the technical team decided what need to be done for the functional story.
+   Ex: [BE] Database - Create the DB schema.
+
+# 4. Configure Jira Project
 
 ## Components Configuration
 
@@ -56,7 +84,7 @@ Open the project space, navigate to Components
 There will be 4 attributes: Component name, Component lead, Component description & Default Assignee
 ![](https://image.prntscr.com/image/kJpHSaejSgOq9picR4xT6A.png)
 
-# 4. Import Trello Board to Jira
+# 5. Import Trello Board to Jira
 
 Actor: Jira Admin
 
