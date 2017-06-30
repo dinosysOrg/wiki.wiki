@@ -7,6 +7,7 @@ Table of contents:
 4. Configure Jira project
     * Board Configuration
     * Ticket type Configuration
+    * Priority Configuration
     * Components Configuration
     * Workflow Configuration
     * Screen Configuration
@@ -57,22 +58,39 @@ In Agile, we divide the work into:
 
 In Jira, we have correspondent ticket types:
 
+![](https://www.atlassian.com/dam/jcr:7f4cf655-1938-41b3-9bdd-49793d7f24fa/epics-vs-stories-agile-development.png)
+
 * Epic ![](https://image.prntscr.com/image/b24phtnaTBevfoumoQG7RQ.png)
 
    Each epic is written as a big module and can contain multiple stories.
+   
    Ex: Path Management, etc.
 
 * Story ![](https://image.prntscr.com/image/4NMhJXjsTDWdi4qo-erqHw.png)
 
    Each story is written as a functional user story, it should be as precise and specific as possible.
+   
    Ex: As a visitor, I can see introduction videos of paths.
 
 * Sub-task ![](https://image.prntscr.com/image/zhg4v8ktSF_jmayfqH4gxQ.png)
 
    Each sub-task can be written in technical terms. These sub-tasks are divided after the technical team decided what need to be done for the functional story.
+   
    Ex: [BE] Database - Create the DB schema.
 
 # 4. Configure Jira Project
+
+## Priority Configuration
+
+Actor: Jira Admin
+
+Go to Jira Admin -> Issues -> Priorities
+
+Priority is defined by priority level descending (highest on top and lowest at the bottom)
+
+By Agile methodology, we define priority level as: Must -> Should -> Could
+
+![](https://image.prntscr.com/image/uQiuDzSaTRiBQPlKkikwSw.png)
 
 ## Components Configuration
 
