@@ -8,6 +8,7 @@ Table of contents:
     * Ticket type Configuration
     * Workflow Configuration
     * Screen Configuration
+5. Import Trello board to Jira
 4. Using Jira
     * Ticket Creation
     * Estimation & Priority
