@@ -2,6 +2,7 @@ This repository purpose is to document the process of Agile Project Management u
 
 Table of contents:
 1. Introduction to Jira
+    * Project Space
 2. Setup Jira project
 3. Align Jira ticket type with Agile methodology
 4. Configure Jira project
@@ -32,6 +33,13 @@ Disadvantage:
 * High cost
 * Configuration is difficult
 * Redundant features
+
+## Project Space
+Each Project will have:
+* A backlog board which lists all stories in backlog and planned sprints
+![](https://image.prntscr.com/image/vdrf6B9dQdqF0X19yQsGSw.png)
+* A Scrum board which lists all sub-tasks and the ability for users to drag & drop tasks, each action will automatically change status
+![](https://image.prntscr.com/image/lXe3RxuWRWqV84op8EWmfQ.png)
 
 # 2. Setup Jira Project
 
