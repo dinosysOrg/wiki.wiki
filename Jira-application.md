@@ -47,6 +47,19 @@ Input a project name and key (key will be used as prefix for all ticket title)
 
 Actor: Jira Admin
 
+## Install import add-on
+
 To import all Trello board, we use free add-on: Trello Importer Plugin for JIM (https://marketplace.atlassian.com/plugins/com.atlassian.jira.plugins.jira-importers-trello-plugin/server/overview)
 
 After download the add-on, go to Jira Admins -> Add-ons -> Manage Add-ons. Choose Upload add-on ![](https://image.prntscr.com/image/GVJlqCnBR62IZRHNY44XGg.png)
+
+Open the path to the atlassian-plugin.xml in jira-importers-trello-plugin-1.5.0 folder
+
+## Import Trello board
+
+Go to Jira Admins -> System -> External System Import -> Trello.
+
+You will need to login in Trello at the same time to authorize for the importing.
+
+After authorized, you can choose the board you want to import, it will create a NEW project space in Jira.
+![](https://image.prntscr.com/image/6cRp7TIBStmzynqgLpVSzw.png)
