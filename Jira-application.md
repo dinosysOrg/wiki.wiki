@@ -13,7 +13,8 @@ Table of contents:
     * Workflow Configuration
     * Screen Configuration
 5. Import Trello board to Jira
-6. Using Jira
+6. Jira Process
+    * All ticket type status flow
     * Ticket Creation
     * Estimation & Priority
     * Sprint Planning
@@ -132,5 +133,18 @@ After authorized, you can choose the board you want to import, it will create a 
 ![](https://image.prntscr.com/image/6cRp7TIBStmzynqgLpVSzw.png)
 
 # 6. Using Jira
+## All ticket type status flow
+Epic:
+
+![](https://image.prntscr.com/image/zUahiwO1QZKMESjXfWbEyg.png)
+
+Story:
+
+![](https://image.prntscr.com/image/DYVi_Uc5QJuLBx4YinFD2g.png)
+
+Sub-task:
+
+![](https://image.prntscr.com/image/cImZZnF_SNOdMog0M_39Lg.png)
+
 ## Ticket Creation
 ### Module creation
