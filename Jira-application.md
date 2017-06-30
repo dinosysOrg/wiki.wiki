@@ -6,6 +6,7 @@ Table of contents:
 3. Configure Jira project
     * Board Configuration
     * Ticket type Configuration
+    * Components Configuration
     * Workflow Configuration
     * Screen Configuration
 4. Import Trello board to Jira
@@ -42,6 +43,18 @@ Choose the project template: Scrum software development
 
 Input a project name and key (key will be used as prefix for all ticket title)
 ![](https://image.prntscr.com/image/w4PlH76wTlup3FxzctFo2w.png)
+
+# 3. Configure Jira Project
+
+## Components Configuration
+
+Actor: Project Lead
+
+Open the project space, navigate to Components
+![](https://image.prntscr.com/image/YmN7pOzQRMOLCh1PKL7Wmw.png)
+
+There will be 4 attributes: Component name, Component lead, Component description & Default Assignee
+![](https://image.prntscr.com/image/kJpHSaejSgOq9picR4xT6A.png)
 
 # 4. Import Trello Board to Jira
 
