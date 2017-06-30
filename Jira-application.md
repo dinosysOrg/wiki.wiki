@@ -8,15 +8,15 @@ Table of contents:
     * Ticket type Configuration
     * Workflow Configuration
     * Screen Configuration
-5. Import Trello board to Jira
-4. Using Jira
+4. Import Trello board to Jira
+5. Using Jira
     * Ticket Creation
     * Estimation & Priority
     * Sprint Planning
     * Daily Activity
 
 
-# Introduction to Jira
+# 1. Introduction to Jira
 
 Jira is one of top-of-the-line project management tools used by Agile team.
 
@@ -30,9 +30,10 @@ Disadvantage:
 * Configuration is difficult
 * Redundant features
 
-# Setup Jira Project
+# 2. Setup Jira Project
 
 Actor: Jira Admin
+
 Go to Project/Create a Project
 ![](https://image.prntscr.com/image/95sVDd_YTCmbHTxdJ8mdRg.png)
 
@@ -41,3 +42,11 @@ Choose the project template: Scrum software development
 
 Input a project name and key (key will be used as prefix for all ticket title)
 ![](https://image.prntscr.com/image/w4PlH76wTlup3FxzctFo2w.png)
+
+# 4. Import Trello Board to Jira
+
+Actor: Jira Admin
+
+To import all Trello board, we use free add-on: Trello Importer Plugin for JIM (https://marketplace.atlassian.com/plugins/com.atlassian.jira.plugins.jira-importers-trello-plugin/server/overview)
+
+After download the add-on, go to Jira Admins -> Add-ons -> Manage Add-ons. Choose Upload add-on ![](https://image.prntscr.com/image/GVJlqCnBR62IZRHNY44XGg.png)
