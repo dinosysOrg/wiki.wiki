@@ -132,6 +132,27 @@ By Agile methodology, we define priority level as: Must -> Should -> Could
 
 ![](https://image.prntscr.com/image/uQiuDzSaTRiBQPlKkikwSw.png)
 
+## Ticket Type Configuration
+### Create, edit or delete a ticket type
+Actor: Jira Admin
+
+We need to create the list of all ticket types before we can activate the ticket type for a project
+
+In order to create a ticket type, go to Jira Admin -> Issues -> Issue types
+
+![](https://image.prntscr.com/image/idmkmN4ES9CprGUWUXkllg.png)
+
+Click Add issue type (![](https://image.prntscr.com/image/n9XfgnmKS-CnxTNDBEVaQw.png)) to create a new type.
+There will be 2 type: Standard Issue Type (for a normal type) or Sub-Task Issue Type (for a sub level type under a normal type)
+
+### Activate ticket type to a project
+Actor: Project Lead
+
+In the project setting, go to Issue types, choose Actions and Edit Issue Type
+![](https://image.prntscr.com/image/aafEOIQaT-m-qSUOt4X8Lg.png)
+
+In the Issue Type Scheme page, drag and drop Issue Types to activate them for the current scheme.
+![](https://image.prntscr.com/image/Su09wLNvSoWwTxiSSQrS-g.png)
 ## Components Configuration
 
 Actor: Project Lead
