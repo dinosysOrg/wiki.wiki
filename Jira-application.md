@@ -18,6 +18,7 @@ Table of contents:
     * Ticket Creation
     * Estimation & Priority
     * Sprint Planning
+    * Dual-track Scrum
     * Daily Activity
 
 
@@ -80,6 +81,14 @@ In Jira, we have correspondent ticket types:
    Each story is written as a functional user story, it should be as precise and specific as possible.
    
    Ex: As a visitor, I can see introduction videos of paths.
+
+* Task ![](https://image.prntscr.com/image/s6v-1ZD0RiSn8kDYFOwfJQ.png)
+
+   Each task can be written in technical terms. We use task when we need to do something that doesn't impact functionalities of the application, but to improve the performance.
+
+* UX Design ![](https://image.prntscr.com/image/hYDFhZiaS5aT6ZT-u5bs-g.png)
+
+   This is the type for design task. We can breakdown design task into multiple sub-tasks to keep track of the design progress.
 
 * Sub-task ![](https://image.prntscr.com/image/zhg4v8ktSF_jmayfqH4gxQ.png)
 
@@ -148,3 +157,16 @@ Sub-task:
 
 ## Ticket Creation
 ### Module creation
+
+## Dual-track Scrum
+### Why we need to use dual-track Scrum
+This is mainly for design tasks as we need to work on a story, the design should be completed and approved for that story already. Therefore, within the current sprint, the designer need to work on tasks that will be developed in the following sprint.
+![](https://dbcms.s3.amazonaws.com/devbridgecom/bcms/image/f80d324b8b3e4d8b988b045ad7fa9983/2016_02_BlogPost_01.jpg)
+### How to setup dual-track
+In each sprint, we can plan stories (![](https://image.prntscr.com/image/Ok1kLbZ-Q_eVrD1L_e9I6A.png)) and UX design tasks together (![](https://image.prntscr.com/image/3XL2J9ffQNqq_PCdALJzeg.png))
+
+The UX design tasks should be tasks that will be developed in next sprints and linked together with these stories.
+
+In the active sprint board, we will have developers coding the current sprint and designers working on tasks for next sprints.
+
+![](https://image.prntscr.com/image/xDIKPKGcRimqLIbfx593OQ.png)
