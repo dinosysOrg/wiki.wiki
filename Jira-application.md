@@ -97,6 +97,27 @@ In Jira, we have correspondent ticket types:
    Ex: [BE] Database - Create the DB schema.
 
 # 4. Configure Jira Project
+## Board Configuration
+Actor: Project Lead
+
+Go to Board -> Configure
+![](https://image.prntscr.com/image/dbTtPeAxRKSrwoOnjXJYbw.png)
+
+
+### General
+In this tab, we can configure the condition to determine which tickets will be displayed in the board by filter.
+
+As default, all tickets (Story, Task, UX Design) will be displayed on the board. But it can be editable to filter tickets by conditions (Type, Status, Component, Assignee, etc.)
+
+![](https://image.prntscr.com/image/-h036mlKQBaQ4wTa4wlwLw.png)
+
+### Columns
+In this tab, we can configure which columns we want to show on the active sprint board
+![](https://image.prntscr.com/image/t4T-QtkPTWS-YPdYeuoKXQ.png)
+
+In the column configuration, all ticket statuses will need to be mapped on one column.
+(!Note: Tickets with unmapped statuses won't be displayed on the board).
+
 
 ## Priority Configuration
 
