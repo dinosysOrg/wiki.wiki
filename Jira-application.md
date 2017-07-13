@@ -118,7 +118,8 @@ In this tab, we can configure which columns we want to show on the active sprint
 In the column configuration, all ticket statuses will need to be mapped on one column.
 (!Note: Tickets with unmapped statuses won't be displayed on the board).
 
-
+### Swimlanes
+In this tab, we can configure on using the row to group issues. The good way is Stories
 ## Priority Configuration
 
 Actor: Jira Admin
