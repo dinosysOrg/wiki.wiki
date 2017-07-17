@@ -175,6 +175,8 @@ After download the add-on, go to Jira Admins -> Add-ons -> Manage Add-ons. Choos
 
 Open the path to the atlassian-plugin.xml in jira-importers-trello-plugin-1.5.0 folder
 
+### Workflow Configuration
+
 ## Import Trello board
 
 Go to Jira Admins -> System -> External System Import -> Trello.
