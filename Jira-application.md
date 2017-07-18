@@ -185,6 +185,15 @@ In the Diagram, we can Add status ![](https://image.prntscr.com/image/zXA03oDARN
 There are 3 categories of status:
 ![](https://image.prntscr.com/image/dtheig0qQH2NDba1_2tyIQ.png)
 
+For transition, we can link between 2 statuses or allow all statuses to transition to a specific status.
+#### Activate workflow for project
+Actor: Project Lead
+
+In Project Settings, go to Workflows, choose Add Workflow, Add Existing.
+
+We can choose an existing workflow and assign it to an issue type.
+
+After confirm, we will need to map statuses from the old workflow to the new one.
 ## Import Trello board
 
 Go to Jira Admins -> System -> External System Import -> Trello.
