@@ -11,9 +11,8 @@ Table of contents:
     * Priority Configuration
     * Components Configuration
     * Workflow Configuration
-    * Screen Configuration
 5. Import Trello board to Jira
-6. Jira Process
+6. Using Jira
     * All ticket type status flow
     * Ticket Creation
     * Estimation & Priority
@@ -218,8 +217,22 @@ Sub-task:
 ![](https://image.prntscr.com/image/cImZZnF_SNOdMog0M_39Lg.png)
 
 ## Ticket Creation
-### Module creation
+### Version creation
+Actor: Project Lead
 
+On tab Releases, we can create Release Version.
+
+Each version should have a start date, release date and description (these 3 are optional).
+
+After created, version will be displayed on Backlog list, we can drag and drop backlogs to each version to track the release.
+
+![](https://image.prntscr.com/image/TCc_THdeS8CyOeaAq5dnGg.png)
+
+After all tasks are completed, we can choose to build and release the version to production environment.
+### Epic creation
+Actor: Project Lead
+
+Each epic should contains multiple backlogs that are unable to fit inside one sprint.
 ## Dual-track Scrum
 ### Why we need to use dual-track Scrum
 This is mainly for design tasks as we need to work on a story, the design should be completed and approved for that story already. Therefore, within the current sprint, the designer need to work on tasks that will be developed in the following sprint.
