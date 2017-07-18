@@ -176,6 +176,14 @@ After download the add-on, go to Jira Admins -> Add-ons -> Manage Add-ons. Choos
 Open the path to the atlassian-plugin.xml in jira-importers-trello-plugin-1.5.0 folder
 
 ### Workflow Configuration
+#### Workflow Creation
+Actor: Jira admin
+Go to Jira Admin -> Issues -> Workflows -> Add workflow
+
+In the Diagram, we can Add status ![](https://image.prntscr.com/image/zXA03oDARNWVgd4U2BPfAw.png) or Add transition ![](https://image.prntscr.com/image/zXiOb7MfTlqRWJmMeCULbA.png)
+
+There are 3 categories of status:
+![](https://image.prntscr.com/image/dtheig0qQH2NDba1_2tyIQ.png)
 
 ## Import Trello board
 
