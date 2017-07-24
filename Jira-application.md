@@ -294,6 +294,28 @@ Story points: Measurement of complexity
 Assignee: the performer
 
 Description: describe the list of task need to be performed on this task
+## Estimation & Priority
+
+After all stories are broken down into sub-tasks, we need to estimate and give priority to each tasks.
+
+### Estimation
+For each sub-task, the development team needs to estimate complexity point of the task (Story Point). The point is usually given by Fibonacci series (1/2 1 2 3 5 8 13 ...)
+
+**The estimation of a story = sum of all estimations of all sub-tasks.**
+
+For example: if a story contains 2 sub-tasks, each has an estimation of 3 and 5, respectively, then the estimation of the story is 8.
+![](https://image.prntscr.com/image/4J_QGBZXR5q_LDHHv4scVA.png)
+### Priority
+Each story will have a priority, defined by stakeholders (PO, PM, tech lead).
+
+Priority level:
+
+Must = highest level of priority, these features are very essential and must be implemented ASAP
+
+Should = medium level of priority, these features can bring high values but not necessarily as essential as Must priority
+
+Could = low level of priority, these features are nice to have
+![](https://image.prntscr.com/image/uQiuDzSaTRiBQPlKkikwSw.png)
 ## Dual-track Scrum
 ### Why we need to use dual-track Scrum
 This is mainly for design tasks as we need to work on a story, the design should be completed and approved for that story already. Therefore, within the current sprint, the designer need to work on tasks that will be developed in the following sprint.
