@@ -16,6 +16,7 @@ Table of contents:
     * All ticket type status flow
     * Ticket Creation
     * Estimation & Priority
+    * Sprint Creation
     * Sprint Planning
     * Dual-track Scrum
     * Daily Activity
@@ -320,6 +321,18 @@ Priority level:
 
 **Could** = low level of priority, these features are nice to have
 ![](https://image.prntscr.com/image/uQiuDzSaTRiBQPlKkikwSw.png)
+
+## Sprint Creation
+When all backlogs are ready (task breakdown, give priority), we can initiate the sprint.
+
+In Backlog board, we can create the sprint by clicking Create Sprint
+![](https://image.prntscr.com/image/2PraLMXvQLWFqHTrZHgBUQ.png)
+
+After that, it will create an empty sprint, we can drag and drop backlogs into the sprint to plan them
+![](https://image.prntscr.com/image/Vj5cCEd3ShmAbHVlTwxjrw.png)
+
+When all backlogs are planned, we can start the sprint by clicking Start Sprint. It will open a popup for PM to input the duration of the sprint
+![](https://image.prntscr.com/image/8vUzYa8XTmq3tiBsJq0A8w.png)
 ## Dual-track Scrum
 ### Why we need to use dual-track Scrum
 This is mainly for design tasks as we need to work on a story, the design should be completed and approved for that story already. Therefore, within the current sprint, the designer need to work on tasks that will be developed in the following sprint.
