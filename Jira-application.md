@@ -242,6 +242,7 @@ There are 2 ways to create an Epic:
 
 #### Field requirement
 **Epic Name:** label of the epic
+
 **Summary:** epic title
 ### Story creation
 Actor: Project Lead
@@ -313,11 +314,11 @@ Each story will have a priority, defined by stakeholders (PO, PM, tech lead).
 
 Priority level:
 
-**Must **= highest level of priority, these features are very essential and must be implemented ASAP
+**Must** = highest level of priority, these features are very essential and must be implemented ASAP
 
-**Should **= medium level of priority, these features can bring high values but not necessarily as essential as Must priority
+**Should** = medium level of priority, these features can bring high values but not necessarily as essential as Must priority
 
-**Could **= low level of priority, these features are nice to have
+**Could** = low level of priority, these features are nice to have
 ![](https://image.prntscr.com/image/uQiuDzSaTRiBQPlKkikwSw.png)
 ## Dual-track Scrum
 ### Why we need to use dual-track Scrum
