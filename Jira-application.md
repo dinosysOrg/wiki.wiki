@@ -350,3 +350,12 @@ The UX design tasks should be tasks that will be developed in next sprints and l
 In the active sprint board, we will have developers coding the current sprint and designers working on tasks for next sprints.
 
 ![](https://image.prntscr.com/image/xDIKPKGcRimqLIbfx593OQ.png)
+
+## Daily Activity
+Everyday, during work, team members can use the Sprint board to view all assigned tasks
+![](https://image.prntscr.com/image/7WXl85yTTjOgbEqsHktGsw.png)
+
+While working, team members have to drag and drop sub-task tickets to update their states following the workflow
+![](https://image.prntscr.com/image/Mwe0uRy6TxSRYWHwtKFzxQ.png)
+
+When all tasks are completed for a story, team members can choose to update the status of the story to Done
