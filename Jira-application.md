@@ -333,6 +333,11 @@ After that, it will create an empty sprint, we can drag and drop backlogs into t
 
 When all backlogs are planned, we can start the sprint by clicking Start Sprint. It will open a popup for PM to input the duration of the sprint
 ![](https://image.prntscr.com/image/8vUzYa8XTmq3tiBsJq0A8w.png)
+## Sprint Planning
+During the sprint planning meeting, the PM need to go through all backlogs and assign each sub-task to a team member.
+
+PM can do it by changing the Assignee of the sub-task ticket
+![](https://image.prntscr.com/image/_AYGotvcTz6if_yqIHrKyg.png)
 ## Dual-track Scrum
 ### Why we need to use dual-track Scrum
 This is mainly for design tasks as we need to work on a story, the design should be completed and approved for that story already. Therefore, within the current sprint, the designer need to work on tasks that will be developed in the following sprint.
