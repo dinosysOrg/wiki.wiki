@@ -233,13 +233,16 @@ After all tasks are completed, we can choose to build and release the version to
 Actor: Project Lead
 
 Each epic should contains multiple backlogs that are unable to fit inside one sprint.
-
+#### How to create an Epic
 There are 2 ways to create an Epic:
 1) Create and Issue Type = Epic
 ![](https://image.prntscr.com/image/UiZNbkWgREy4zb05pnjGQQ.png)
 2) On Backlog board, choose Create epic in Epics navigation panel
 ![](https://image.prntscr.com/image/hYj-EAg4SiW--pDwNT9wHA.png)
-User has to specify Epic Name & Summary. These information will be used as the label for the Epic
+
+#### Field requirement
+**Epic Name:** label of the epic
+**Summary:** epic title
 ### Story creation
 Actor: Project Lead
 
@@ -259,19 +262,19 @@ There are 2 ways to create a story:
 2) In Backlog Board, choose Create issue, type = Story
 ![](https://image.prntscr.com/image/MrH7dyAWTR_K6WfGfcXJxA.png)
 #### Field requirements
-Summary: Story title
+**Summary:** Story title
 
-Epic Link: choose Epic label to link Story to an Epic
+**Epic Link:** choose Epic label to link Story to an Epic
 
-Priority: priority of the story (Must, Should, Could)
+**Priority:** priority of the story (Must, Should, Could)
 
-Story Points: measurement of complexity
+**Story Points:** measurement of complexity
 
-Fix Version/s: Release version of the story
+**Fix Version/s:** Release version of the story
 
-Assignee: the person in charge, usually PM
+**Assignee:** the person in charge, usually PM
 
-Description: describe the functionality of the story
+**Description:** describe the functionality of the story
 
 ### Sub-task Creation
 
@@ -283,17 +286,17 @@ In the sub-task creation form, we need to fill in information
 ![](https://image.prntscr.com/image/qNfk_1kpRxCQR_m_AXcs-w.png)
 
 #### Field Requirement
-Summary: name of task
+**Summary:** name of task
 
-Priority: Must, Should, Could
+**Priority:** Must, Should, Could
 
-Component/s: technical type of task (Frontend, backend, iOS, Android, etc.)
+**Component/s:** technical type of task (Frontend, backend, iOS, Android, etc.)
 
-Story points: Measurement of complexity
+**Story points:** Measurement of complexity
 
-Assignee: the performer
+**Assignee:** the performer
 
-Description: describe the list of task need to be performed on this task
+**Description:** describe the list of task need to be performed on this task
 ## Estimation & Priority
 
 After all stories are broken down into sub-tasks, we need to estimate and give priority to each tasks.
@@ -310,11 +313,11 @@ Each story will have a priority, defined by stakeholders (PO, PM, tech lead).
 
 Priority level:
 
-Must = highest level of priority, these features are very essential and must be implemented ASAP
+**Must **= highest level of priority, these features are very essential and must be implemented ASAP
 
-Should = medium level of priority, these features can bring high values but not necessarily as essential as Must priority
+**Should **= medium level of priority, these features can bring high values but not necessarily as essential as Must priority
 
-Could = low level of priority, these features are nice to have
+**Could **= low level of priority, these features are nice to have
 ![](https://image.prntscr.com/image/uQiuDzSaTRiBQPlKkikwSw.png)
 ## Dual-track Scrum
 ### Why we need to use dual-track Scrum
