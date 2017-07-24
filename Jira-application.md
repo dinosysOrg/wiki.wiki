@@ -214,7 +214,7 @@ Story:
 
 Sub-task:
 
-![](https://image.prntscr.com/image/cImZZnF_SNOdMog0M_39Lg.png)
+![](https://image.prntscr.com/image/iigc0aYHSlumc1cr_aDWYQ.png)
 
 ## Ticket Creation
 ### Version creation
@@ -233,6 +233,13 @@ After all tasks are completed, we can choose to build and release the version to
 Actor: Project Lead
 
 Each epic should contains multiple backlogs that are unable to fit inside one sprint.
+
+There are 2 ways to create an Epic:
+1) Create and Issue Type = Epic
+![](https://image.prntscr.com/image/UiZNbkWgREy4zb05pnjGQQ.png)
+2) On Backlog board, choose Create epic in Epics navigation panel
+![](https://image.prntscr.com/image/hYj-EAg4SiW--pDwNT9wHA.png)
+User has to specify Epic Name & Summary. These information will be used as the label for the Epic
 ## Dual-track Scrum
 ### Why we need to use dual-track Scrum
 This is mainly for design tasks as we need to work on a story, the design should be completed and approved for that story already. Therefore, within the current sprint, the designer need to work on tasks that will be developed in the following sprint.
