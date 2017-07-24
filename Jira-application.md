@@ -260,13 +260,40 @@ There are 2 ways to create a story:
 ![](https://image.prntscr.com/image/MrH7dyAWTR_K6WfGfcXJxA.png)
 #### Field requirements
 Summary: Story title
+
 Epic Link: choose Epic label to link Story to an Epic
+
 Priority: priority of the story (Must, Should, Could)
+
 Story Points: measurement of complexity
+
 Fix Version/s: Release version of the story
+
 Assignee: the person in charge, usually PM
+
 Description: describe the functionality of the story
 
+### Sub-task Creation
+
+After a story is created, we need to breakdown the story into tasks, which need to be done in order to complete the story.
+#### Breakdown sub-task
+In story ticket page, we can choose to add a sub-task into the story
+![](https://image.prntscr.com/image/Ckr_fZtAQjiFFmTImHRGxg.png)
+In the sub-task creation form, we need to fill in information
+![](https://image.prntscr.com/image/qNfk_1kpRxCQR_m_AXcs-w.png)
+
+#### Field Requirement
+Summary: name of task
+
+Priority: Must, Should, Could
+
+Component/s: technical type of task (Frontend, backend, iOS, Android, etc.)
+
+Story points: Measurement of complexity
+
+Assignee: the performer
+
+Description: describe the list of task need to be performed on this task
 ## Dual-track Scrum
 ### Why we need to use dual-track Scrum
 This is mainly for design tasks as we need to work on a story, the design should be completed and approved for that story already. Therefore, within the current sprint, the designer need to work on tasks that will be developed in the following sprint.
