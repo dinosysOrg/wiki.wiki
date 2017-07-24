@@ -240,6 +240,33 @@ There are 2 ways to create an Epic:
 2) On Backlog board, choose Create epic in Epics navigation panel
 ![](https://image.prntscr.com/image/hYj-EAg4SiW--pDwNT9wHA.png)
 User has to specify Epic Name & Summary. These information will be used as the label for the Epic
+### Story creation
+Actor: Project Lead
+
+A story backlog is a functional feature that we want to develop on the product. It should be written as clear and specific as possible.
+
+Ex: As a visitor, I can see the teacher information.
+
+Ideally, each story should be linked to a version and epic so that we know that story will contribute to the vision of the application. In Jira backlog board, the version and epic of the story will appear on the right side of it if everything is done properly.
+
+![](https://image.prntscr.com/image/C8argPxuRF_bZSDY3O8CSQ.png)
+
+#### How to create a Story
+There are 2 ways to create a story:
+1) Use Create button and Issue Type = Story
+![](https://image.prntscr.com/image/8LcOG4p-QKK5W-dstnSArg.png)
+
+2) In Backlog Board, choose Create issue, type = Story
+![](https://image.prntscr.com/image/MrH7dyAWTR_K6WfGfcXJxA.png)
+#### Field requirements
+Summary: Story title
+Epic Link: choose Epic label to link Story to an Epic
+Priority: priority of the story (Must, Should, Could)
+Story Points: measurement of complexity
+Fix Version/s: Release version of the story
+Assignee: the person in charge, usually PM
+Description: describe the functionality of the story
+
 ## Dual-track Scrum
 ### Why we need to use dual-track Scrum
 This is mainly for design tasks as we need to work on a story, the design should be completed and approved for that story already. Therefore, within the current sprint, the designer need to work on tasks that will be developed in the following sprint.
