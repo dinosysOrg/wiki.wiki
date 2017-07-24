@@ -161,19 +161,6 @@ Open the project space, navigate to Components
 
 There will be 4 attributes: Component name, Component lead, Component description & Default Assignee
 ![](https://image.prntscr.com/image/kJpHSaejSgOq9picR4xT6A.png)
-
-# 5. Import Trello Board to Jira
-
-Actor: Jira Admin
-
-## Install import add-on
-
-To import all Trello board, we use free add-on: Trello Importer Plugin for JIM (https://marketplace.atlassian.com/plugins/com.atlassian.jira.plugins.jira-importers-trello-plugin/server/overview)
-
-After download the add-on, go to Jira Admins -> Add-ons -> Manage Add-ons. Choose Upload add-on ![](https://image.prntscr.com/image/GVJlqCnBR62IZRHNY44XGg.png)
-
-Open the path to the atlassian-plugin.xml in jira-importers-trello-plugin-1.5.0 folder
-
 ### Workflow Configuration
 #### Workflow Creation
 Actor: Jira admin
@@ -193,6 +180,19 @@ In Project Settings, go to Workflows, choose Add Workflow, Add Existing.
 We can choose an existing workflow and assign it to an issue type.
 
 After confirm, we will need to map statuses from the old workflow to the new one.
+# 5. Import Trello Board to Jira
+
+Actor: Jira Admin
+
+## Install import add-on
+
+To import all Trello board, we use free add-on: Trello Importer Plugin for JIM (https://marketplace.atlassian.com/plugins/com.atlassian.jira.plugins.jira-importers-trello-plugin/server/overview)
+
+After download the add-on, go to Jira Admins -> Add-ons -> Manage Add-ons. Choose Upload add-on ![](https://image.prntscr.com/image/GVJlqCnBR62IZRHNY44XGg.png)
+
+Open the path to the atlassian-plugin.xml in jira-importers-trello-plugin-1.5.0 folder
+
+
 ## Import Trello board
 
 Go to Jira Admins -> System -> External System Import -> Trello.
