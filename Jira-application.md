@@ -161,8 +161,8 @@ Open the project space, navigate to Components
 
 There will be 4 attributes: Component name, Component lead, Component description & Default Assignee
 ![](https://image.prntscr.com/image/kJpHSaejSgOq9picR4xT6A.png)
-### Workflow Configuration
-#### Workflow Creation
+## Workflow Configuration
+### Workflow Creation
 Actor: Jira admin
 Go to Jira Admin -> Issues -> Workflows -> Add workflow
 
@@ -172,7 +172,7 @@ There are 3 categories of status:
 ![](https://image.prntscr.com/image/dtheig0qQH2NDba1_2tyIQ.png)
 
 For transition, we can link between 2 statuses or allow all statuses to transition to a specific status.
-#### Activate workflow for project
+### Activate workflow for project
 Actor: Project Lead
 
 In Project Settings, go to Workflows, choose Add Workflow, Add Existing.
